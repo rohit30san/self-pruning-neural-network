@@ -82,6 +82,3 @@ Custom `nn.Module` replacing `nn.Linear`:
 
 The network achieves **96.5% sparsity with only ~1% accuracy loss** (λ=1e-3), demonstrating massive over-parameterization in standard architectures.
 
-## License
-
-MIT
